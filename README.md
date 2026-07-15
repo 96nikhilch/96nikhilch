@@ -81,6 +81,14 @@
 
 ---
 
-> 💡 *"First, solve the problem. Then, write the code."* - John Johnson
+### ✍️ Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 👀 Profile Views
+
+[![](https://komarev.com/ghpvc/?username=96nikhilch&icon=0&color=0)](https://visitcount.itsvg.in)
+
+---
 
 ⭐ Thanks for visiting my profile!
