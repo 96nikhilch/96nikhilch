@@ -1,18 +1,19 @@
 # 💫 Hi 👋, I'm Nikhil
 
-**MCA Student | Flutter & Dart Learner | Java • DSA • SQL**
+**MCA Student & Flutter Learner**
 
 <p align="center">
-  🚀 <b>"MCA student primarily focused on Flutter development, utilizing PHP and MySQL to build my own backends, while actively practicing Java and DSA for software engineering placements."</b>
+  🚀 <b>MCA student dedicating my time to learning Flutter for mobile development, while maintaining a basic understanding of Java, SQL, and web technologies.</b>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 **Education:** MCA Student
-- 📱 **Current Focus:** Learning Flutter for mobile apps and building backends with PHP & MySQL.
-- ☕ **Core Fundamentals:** Practicing Java, DSA, and SQL daily to prepare for software engineering placements.
+- 🎓 **Education:** BCA & currently pursuing MCA.
+- 📱 **Primary Focus:** Practicing Flutter & Dart every day to build mobile applications.
+- 🌐 **Web (Familiarity):** Basic knowledge of HTML, CSS, JS, React, Node.js, and PHP.
+- ☕ **Core (Familiarity):** Basic knowledge of Core Java, OOPs concepts, and MySQL.
 - ⚡ **Fun fact:** Every expert was once a beginner. 🌱
 
 ---
@@ -26,62 +27,47 @@
 
 # 💻 Tech Stack & Skills
 
-### 📱 Mobile Development
+### 📱 Mobile Development (Primary Focus)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 
-### ☕ Core Computer Science
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Database-003B57?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🌐 Web Development
+### 🌐 Web Development (Basics)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### 🗄️ Database
+### ☕ Core CS & Databases (College Foundation)
+![Java](https://img.shields.io/badge/Core_Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Database-003B57?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🛠️ Tools
+### 🛠️ Tools & Version Control
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-F37623.svg?style=for-the-badge&logo=xampp&logoColor=white)
-
-### 🚀 Deployment & Hosting
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 
 ---
 
-# 🚧 My Roadmap & Learning Goals
+# 🚧 Learning Roadmap
 
-> *I am at the beginning of my MCA journey and coding every day to build my skills. Here is my active roadmap of what I am practicing and planning to build next:*
+> *I am actively practicing my skills and will be uploading projects here soon!* 🚀
 
-### ☕ Core Fundamentals (Active Daily Practice)
-- **Java & DSA:** Building strong problem-solving skills and object-oriented programming concepts to prepare for placements.
-- **SQL:** Mastering database design, complex queries, and data management.
+### 📱 Mobile Goals
+- Learning Flutter state management and UI design to build my first full mobile application.
 
-### 📱 Upcoming Mobile Projects (Flutter)
-- **Expense Tracker App:** Building a daily expense manager to master Flutter UI design and Firebase state management.
-
-### 🌐 Upcoming Web Projects (PHP)
-- **Student Management System:** Creating a complete CRUD application using PHP and MySQL to understand full-stack data flow and backend architecture.
+### 🌐 Web & Core Goals
+- Uploading small React, Node.js, and Java practice programs to understand backend logic and OOP concepts.
 
 # 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=96nikhilch&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=96nikhilch&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=96nikhilch&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
@@ -93,16 +79,6 @@
 
 ---
 
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-### 👀 Profile Views
-
-[![](https://komarev.com/ghpvc/?username=96nikhilch&icon=0&color=0)](https://visitcount.itsvg.in)
-
----
+> 💡 *"First, solve the problem. Then, write the code."* - John Johnson
 
 ⭐ Thanks for visiting my profile!
